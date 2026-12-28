@@ -1,15 +1,15 @@
 {
-    "motd": "\u65e0\u653f\u5e9c\uff0c\u65e0\u9650\u5236\uff0c\u7eaf\u7cb9\u751f\u5b58 \/ Pure Chaos, Pure Survival.",
+    "motd": "无规则生存，纯粹无政府 / No Rules Survival, Pure Anarchy.",
     "showJson": false,
-    "pingIp": "147.185.221.25",
-    "pingPort": "24737",
-    "displayIp": "147.185.221.25",
-    "displayPort": "24737",
+    "pingIp": "analyzing-actively.tun.ply.gg",
+    "pingPort": "25565",
+    "displayIp": "analyzing-actively.tun.ply.gg",
+    "displayPort": "25565",
     "themeMode": "static",
     "themeColor": "#00f5d4",
     "rainbowSpeed": 8000,
     "pingDelay": 40000,
-    "discordLink": "https:\/\/discord.gg\/3RvvM7Gsqm",
-    "rulesText": "\ud83e\udd40No doxing\r\n\ud83d\ude2dNo ddos\r\n\ud83e\udd72No spamming in discord server",
+    "discordLink": "https://discord.gg/yw8MnhbgHm",
+    "rulesText": "01. In-game: Zero rules. Griefing, raiding, trapping, and PvP are all fair game.\n02. No doxxing or leaking real-life info (IPs, addresses, personal accounts).\n03. No DDoS, botnets, or infrastructure attacks against the server or tunnel.\n04. Keep Discord clean: no spam, NSFW dumps, or malicious links.",
     "maintenanceMode": false
 }
