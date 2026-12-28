@@ -17,11 +17,7 @@
             --offline: #ef4444;
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             background-color: var(--bg);
@@ -36,10 +32,7 @@
             background-size: 32px 32px;
         }
 
-        ::selection {
-            background: var(--accent);
-            color: #000;
-        }
+        ::selection { background: var(--accent); color: #000; }
 
         .container {
             width: 100%;
@@ -51,7 +44,6 @@
             flex-direction: column;
         }
 
-        /* Maintenance */
         #maintenance-screen {
             display: none;
             min-height: 100vh;
@@ -75,7 +67,6 @@
             margin-bottom: 0.75rem;
         }
 
-        /* Header */
         header {
             border-bottom: 2px solid var(--text);
             padding-bottom: 1.25rem;
@@ -121,7 +112,6 @@
             padding-left: 0.85rem;
         }
 
-        /* Grid / Status Panel */
         .panel {
             border: 1px solid var(--border);
             background: var(--surface);
@@ -210,22 +200,12 @@
         }
 
         @media (max-width: 520px) {
-            .stats-grid {
-                grid-template-columns: 1fr;
-            }
-            .stat-cell + .stat-cell {
-                border-left: none !important;
-                border-top: 1px solid var(--border);
-            }
+            .stats-grid { grid-template-columns: 1fr; }
+            .stat-cell + .stat-cell { border-left: none !important; border-top: 1px solid var(--border); }
         }
 
-        .stat-cell {
-            padding: 1rem;
-        }
-
-        .stat-cell + .stat-cell {
-            border-left: 1px solid var(--border);
-        }
+        .stat-cell { padding: 1rem; }
+        .stat-cell + .stat-cell { border-left: 1px solid var(--border); }
 
         .stat-value {
             font-size: 1.25rem;
@@ -233,7 +213,6 @@
             color: var(--accent);
         }
 
-        /* Actions */
         .actions {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -242,9 +221,7 @@
         }
 
         @media (max-width: 520px) {
-            .actions {
-                grid-template-columns: 1fr;
-            }
+            .actions { grid-template-columns: 1fr; }
         }
 
         .btn {
@@ -264,10 +241,7 @@
             transition: all 0.12s;
         }
 
-        .btn:hover {
-            border-color: var(--text);
-            background: #1a1a1a;
-        }
+        .btn:hover { border-color: var(--text); background: #1a1a1a; }
 
         .btn-accent {
             background: var(--accent);
@@ -275,17 +249,9 @@
             color: #000;
         }
 
-        .btn-accent:hover {
-            background: #fff;
-            border-color: #fff;
-            color: #000;
-        }
+        .btn-accent:hover { background: #fff; border-color: #fff; color: #000; }
 
-        /* JSON Resource */
-        #json-resource-section {
-            display: none;
-            margin-bottom: 2rem;
-        }
+        #json-resource-section { display: none; margin-bottom: 2rem; }
 
         details.panel summary {
             padding: 0.75rem 1rem;
@@ -298,14 +264,8 @@
             list-style: none;
         }
 
-        details.panel summary:hover {
-            color: var(--text);
-        }
-
-        details.panel[open] summary {
-            border-bottom: 1px solid var(--border);
-            color: var(--text);
-        }
+        details.panel summary:hover { color: var(--text); }
+        details.panel[open] summary { border-bottom: 1px solid var(--border); color: var(--text); }
 
         pre#api-resource-display {
             padding: 1rem;
@@ -316,7 +276,6 @@
             max-height: 360px;
         }
 
-        /* Modal */
         .modal-backdrop {
             display: none;
             position: fixed;
@@ -328,9 +287,7 @@
             padding: 1rem;
         }
 
-        .modal-backdrop.open {
-            display: flex;
-        }
+        .modal-backdrop.open { display: flex; }
 
         .modal {
             width: 100%;
@@ -339,9 +296,7 @@
             border: 2px solid var(--text);
         }
 
-        .modal-body {
-            padding: 1.25rem;
-        }
+        .modal-body { padding: 1.25rem; }
 
         #rules-list {
             list-style: none;
@@ -358,7 +313,6 @@
             background: #0a0a0a;
         }
 
-        /* Footer */
         footer {
             margin-top: auto;
             padding-top: 1.25rem;
@@ -373,14 +327,8 @@
             letter-spacing: 0.08em;
         }
 
-        footer a {
-            color: var(--text);
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            color: var(--accent);
-        }
+        footer a { color: var(--text); text-decoration: none; }
+        footer a:hover { color: var(--accent); }
     </style>
 </head>
 <body>
@@ -450,7 +398,7 @@
 
         <footer>
             <span>&copy; 2026 7B8T ANARCHY</span>
-            <a href="https://discord.gg/yw8MnhbgHm" target="_blank" rel="noopener" class="discord-link">DISCORD.GG/YW8MNHBGHM</a>
+            <a href="https://discord.gg/yw8MnhbgHm" target="_blank" rel="noopener" class="discord-link" id="discord-footer-text">DISCORD.GG/YW8MNHBGHM</a>
         </footer>
     </div>
 
@@ -521,9 +469,7 @@
                     statusEl.innerText = "ONLINE";
                     statusEl.style.color = "var(--online)";
                     dot.className = "dot online";
-                    if (data.version) {
-                        versionEl.innerText = data.version;
-                    }
+                    if (data.version) versionEl.innerText = data.version;
                 } else {
                     countEl.innerText = "0";
                     statusEl.innerText = "OFFLINE";
@@ -542,7 +488,6 @@
                 if (!res.ok) throw new Error("No settings.json");
                 const s = await res.json();
 
-                // Maintenance toggle
                 if (s.maintenanceMode) {
                     document.getElementById('main-content').style.display = 'none';
                     document.getElementById('maintenance-screen').style.display = 'flex';
@@ -552,7 +497,6 @@
                     document.getElementById('maintenance-screen').style.display = 'none';
                 }
 
-                // MOTD
                 const motdEl = document.getElementById('admin-motd');
                 if (s.motd && s.motd.trim()) {
                     motdEl.innerText = s.motd;
@@ -561,7 +505,6 @@
                     motdEl.style.display = 'none';
                 }
 
-                // IP, Port, Discord (fallback to new defaults if empty)
                 const displayIp = s.displayIp || DEFAULTS.ip;
                 const displayPort = s.displayPort || DEFAULTS.port;
                 const discordLink = s.discordLink || DEFAULTS.discord;
@@ -572,7 +515,11 @@
                     el.href = discordLink;
                 });
 
-                // Rules
+                const footerText = document.getElementById('discord-footer-text');
+                if (footerText) {
+                    footerText.innerText = discordLink.replace(/^https?:\/\//i, '').toUpperCase();
+                }
+
                 if (s.rulesText && s.rulesText.trim()) {
                     const rulesList = document.getElementById('rules-list');
                     rulesList.innerHTML = '';
@@ -585,10 +532,8 @@
                     });
                 }
 
-                // Optional Raw JSON viewer
                 document.getElementById('json-resource-section').style.display = s.showJson ? 'block' : 'none';
 
-                // Accent color override (optional)
                 if (s.themeColor) {
                     document.documentElement.style.setProperty('--accent', s.themeColor);
                 }
@@ -603,14 +548,12 @@
                     window.pingTimer = setInterval(updateServerStatus, window.PING_DELAY);
                 }
             } catch (e) {
-                // Keep defaults if settings.json is missing or unreachable
                 if (!window.pingTimer) {
                     window.pingTimer = setInterval(updateServerStatus, window.PING_DELAY);
                 }
             }
         }
 
-        // Initial run
         updateServerStatus();
         loadSettings();
         setInterval(loadSettings, 10000);
